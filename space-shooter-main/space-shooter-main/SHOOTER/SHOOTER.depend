@@ -1,0 +1,8 @@
+# depslib dependency file v1.0
+1762891058 source:d:\downloads\space-shooter-main\space-shooter-main\main.cpp
+	<windows.h>
+	<stdio.h>
+	<stdlib.h>
+	<GL/glut.h>
+	<math.h>
+
